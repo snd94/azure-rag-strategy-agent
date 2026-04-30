@@ -1,0 +1,11 @@
+azure-core
+azure-identity
+azure-storage-blob
+azure-ai-documentintelligence
+azure-search-documents>=11.5.0
+agent-framework
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+requests
